@@ -1,0 +1,36 @@
+# Environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# SimpleCoder runtime files
+.simplecoder_permissions.json
+
+# Claude Code internal
+.claude/
+
+# Videos (commit separately via GitHub Release)
+*.mov
+*.mp4
+*.avi

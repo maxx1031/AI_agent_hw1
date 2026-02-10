@@ -1,6 +1,8 @@
 # AI Agents @ Dartmouth College
 ## Problem Set 1, Part III: SimpleCoder
 
+Video Path: **https://drive.google.com/file/d/1qPpzWbbldsn-7RMmm-BtWQ8H4-41F5ST/view?usp=drive_link**
+
 In this assignment, you will build **SimpleCoder**, a CLI coding agent that can help you write code, navigate codebases, and complete various software engineering tasks. This agent will use several useful concepts from the modern AI Agent development stack: tool use, Retrieval-Augmented Generation (RAG), context management, and task planning, etc.
 
 By the end of this assignment, you should have a working coding agent that you should use to build a demo project (we suggest a simple Python project — your choice).
